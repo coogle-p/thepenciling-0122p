@@ -14,13 +14,15 @@ body {
     padding: 2rem;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    max-width: 720px;
+    width: calc(100% - 2rem);
 }
 
 h1 {
     color: #333;
 }
 
-#nickname-display {
+#quote-display {
     font-size: 2rem;
     font-weight: bold;
     margin: 2rem 0;
@@ -43,4 +45,53 @@ button {
 
 button:hover {
     background-color: #0056b3;
+}
+
+.philosopher {
+    font-size: 1.2rem;
+    font-style: italic;
+    margin-top: 1rem;
+    color: #555;
+}
+
+.quote-form {
+    margin-top: 2rem;
+    text-align: left;
+    border-top: 1px solid #eee;
+    padding-top: 1.5rem;
+}
+
+.quote-form h2 {
+    margin: 0 0 1rem;
+    color: #333;
+    font-size: 1.2rem;
+}
+
+.quote-form label {
+    display: block;
+    font-weight: bold;
+    margin: 0.75rem 0 0.5rem;
+    color: #444;
+}
+
+.quote-form input,
+.quote-form textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.quote-form button {
+    margin-top: 1rem;
+    width: 100%;
+}
+
+.form-status {
+    margin: 0.75rem 0 0;
+    color: #1a7f37;
+    font-weight: bold;
+    min-height: 1.25rem;
 }

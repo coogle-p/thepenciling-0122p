@@ -1,16 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Random Nickname Generator</title>
+    <title>철학자 명언 생성기</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
-        <h1>Random Nickname Generator</h1>
-        <div id="nickname-display"></div>
-        <button id="generate-btn">Generate New Nickname</button>
+        <h1>철학자 명언 생성기</h1>
+        <div id="quote-display" aria-live="polite"></div>
+        <button id="generate-quote-btn">명언 뽑기</button>
+        <form class="quote-form" action="https://formspree.io/f/xqepzpln" method="POST" id="quote-form">
+            <h2>내 명언 등록</h2>
+            <label for="name">이름</label>
+            <input type="text" id="name" name="name" placeholder="예: 김철수" required>
+       
+            <label for="quote">명언</label>
+            <textarea id="quote" name="quote" rows="3" placeholder="명언을 입력하세요" required></textarea>
+            <button type="submit">폼스프리로 전송</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
     </div>
     <script src="main.js"></script>
 </body>
