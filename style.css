@@ -1,24 +1,34 @@
 body {
     font-family: sans-serif;
+    background-color: #f0f0f0;
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
-    background-color: #f0f0f0;
+    height: 100vh;
+    margin: 0;
 }
 
 .container {
     text-align: center;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #333;
 }
 
 button {
-    padding: 10px 20px;
-    border: none;
-    border-radius: 5px;
     background-color: #007bff;
     color: white;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    border-radius: 5px;
     cursor: pointer;
-    margin-bottom: 20px;
+    transition: background-color 0.3s;
 }
 
 button:hover {
@@ -26,15 +36,17 @@ button:hover {
 }
 
 #image-container {
+    margin-top: 2rem;
     width: 500px;
     height: 500px;
     border: 1px solid #ccc;
+    background-color: #eee;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-#cute-image {
+#dog-image {
     max-width: 100%;
     max-height: 100%;
 }
