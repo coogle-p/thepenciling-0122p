@@ -20,6 +20,16 @@ h1 {
     color: #333;
 }
 
+#nickname-display {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 2rem 0;
+    padding: 1rem;
+    border: 2px dashed #ccc;
+    border-radius: 5px;
+    min-height: 50px;
+}
+
 button {
     background-color: #007bff;
     color: white;
@@ -33,20 +43,4 @@ button {
 
 button:hover {
     background-color: #0056b3;
-}
-
-#image-container {
-    margin-top: 2rem;
-    width: 500px;
-    height: 500px;
-    border: 1px solid #ccc;
-    background-color: #eee;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-#dog-image {
-    max-width: 100%;
-    max-height: 100%;
 }
