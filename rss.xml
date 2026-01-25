@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Philosophy Notes</title>
+    <link>https://thepenciling-0122p.pages.dev/</link>
+    <description>Curated philosopher quotes with reflections and daily advice.</description>
+    <language>ko</language>
+    <item>
+      <title>철학자 명언 생성기</title>
+      <link>https://thepenciling-0122p.pages.dev/</link>
+      <description>명언, 해설, 오늘의 조언을 한 화면에서 제공합니다.</description>
+      <guid isPermaLink="true">https://thepenciling-0122p.pages.dev/</guid>
+    </item>
+  </channel>
+</rss>

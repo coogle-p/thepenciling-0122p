@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f7f1e7"/>
+      <stop offset="100%" stop-color="#e6dccb"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#d5a15a"/>
+      <stop offset="100%" stop-color="#b87333"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <path d="M0 430 L260 250 L520 420 L780 220 L1200 420 L1200 630 L0 630 Z" fill="#50645b"/>
+  <path d="M0 500 L220 360 L520 500 L780 340 L1200 480 L1200 630 L0 630 Z" fill="#3b4a44"/>
+  <circle cx="980" cy="140" r="58" fill="url(#sun)"/>
+  <text x="90" y="180" font-size="56" font-family="Georgia, 'Times New Roman', serif" fill="#1a1916">Philosophy Notes</text>
+  <text x="90" y="250" font-size="36" font-family="'DM Sans', Arial, sans-serif" fill="#2c2b2a">철학자 명언과 오늘의 조언</text>
+  <text x="90" y="310" font-size="28" font-family="'DM Sans', Arial, sans-serif" fill="#5a574f">Curated quotes, reflections, and daily guidance</text>
+</svg>
