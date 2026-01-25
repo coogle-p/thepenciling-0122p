@@ -65,11 +65,29 @@ h2 {
     margin-top: -1rem;
     margin-bottom: 1.5rem;
     color: #3e3e3e;
+    display: grid;
+    gap: 1rem;
 }
 
 .quote-meta p {
     margin: 0.5rem 0;
     line-height: 1.6;
+}
+
+.quote-meta-item {
+    background: #fbf7f0;
+    border-radius: 14px;
+    padding: 1rem 1.2rem;
+    border: 1px solid rgba(91, 91, 87, 0.08);
+}
+
+.meta-title {
+    display: inline-block;
+    text-transform: uppercase;
+    letter-spacing: 0.12rem;
+    font-size: 0.7rem;
+    color: #6a5d4b;
+    margin-bottom: 0.35rem;
 }
 
 button,
