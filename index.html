@@ -6,6 +6,7 @@
     <title>철학자 명언 생성기 | Philosophy Notes</title>
     <meta name="description" content="철학자 명언과 해설, 오늘의 조언을 제공하는 명언 사이트. 고전과 현대 명언을 큐레이션해 사유와 실천을 돕습니다.">
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+    <meta name="author" content="Philosophy Notes">
     <link rel="canonical" href="https://thepenciling-0122p.pages.dev/">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="alternate" type="application/rss+xml" title="Philosophy Notes RSS" href="https://thepenciling-0122p.pages.dev/rss.xml">
@@ -17,6 +18,12 @@
     <link rel="alternate" hreflang="x-default" href="https://thepenciling-0122p.pages.dev/">
     <link rel="stylesheet" href="style.css">
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Philosophy Notes">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="es_ES">
     <meta property="og:title" content="철학자 명언 생성기 | Philosophy Notes">
     <meta property="og:description" content="철학자 명언과 해설, 오늘의 조언을 제공하는 명언 사이트.">
     <meta property="og:url" content="https://thepenciling-0122p.pages.dev/">
@@ -24,6 +31,7 @@
     <meta property="og:image:type" content="image/svg+xml">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="자연 풍경과 함께한 Philosophy Notes 명언 카드">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="철학자 명언 생성기 | Philosophy Notes">
     <meta name="twitter:description" content="철학자 명언과 해설, 오늘의 조언을 제공하는 명언 사이트.">
@@ -49,17 +57,42 @@
     <script type="application/ld+json">
         {
           "@context": "https://schema.org",
-          "@type": "WebSite",
-          "name": "Philosophy Notes",
-          "alternateName": "철학자 명언 생성기",
-          "url": "https://thepenciling-0122p.pages.dev/",
-          "inLanguage": ["ko", "en", "ja", "fr", "es"],
-          "description": "철학자 명언과 해설, 오늘의 조언을 제공하는 명언 사이트.",
-          "publisher": {
-            "@type": "Organization",
-            "name": "Philosophy Notes",
-            "url": "https://thepenciling-0122p.pages.dev/"
-          }
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": "https://thepenciling-0122p.pages.dev/#organization",
+              "name": "Philosophy Notes",
+              "url": "https://thepenciling-0122p.pages.dev/"
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://thepenciling-0122p.pages.dev/#website",
+              "url": "https://thepenciling-0122p.pages.dev/",
+              "name": "Philosophy Notes",
+              "alternateName": "철학자 명언 생성기",
+              "description": "철학자 명언과 해설, 오늘의 조언을 제공하는 명언 사이트.",
+              "inLanguage": ["ko", "en", "ja", "fr", "es"],
+              "publisher": {
+                "@id": "https://thepenciling-0122p.pages.dev/#organization"
+              }
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://thepenciling-0122p.pages.dev/#webpage",
+              "url": "https://thepenciling-0122p.pages.dev/",
+              "name": "철학자 명언 생성기 | Philosophy Notes",
+              "isPartOf": {
+                "@id": "https://thepenciling-0122p.pages.dev/#website"
+              },
+              "primaryImageOfPage": {
+                "@type": "ImageObject",
+                "url": "https://thepenciling-0122p.pages.dev/og-image.svg",
+                "width": 1200,
+                "height": 630
+              },
+              "inLanguage": "ko"
+            }
+          ]
         }
     </script>
 </head>
