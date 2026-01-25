@@ -10,24 +10,48 @@
 </head>
 <body>
     <header class="site-header">
-        <div class="container">
-            <p class="site-badge">Philosophy Notes</p>
-            <h1>철학자 명언 생성기</h1>
-            <p class="subtitle">
-                생각을 정리하고 삶을 단단하게 만드는 명언을 엄선해 제공합니다.
-                오늘의 문장을 읽고, 짧은 해설과 실천 아이디어를 확인하세요.
-            </p>
-            <nav class="site-nav" aria-label="페이지 안내">
-                <a href="#quote-section">오늘의 명언</a>
-                <a href="#about-section">사이트 소개</a>
-                <a href="#insight-section">해설</a>
-                <a href="#submit-section">명언 등록</a>
-                <a href="#disqus_thread">댓글</a>
-            </nav>
+        <div class="hero">
+            <div class="hero-media" role="img" aria-label="광활한 자연 풍경"></div>
+            <div class="hero-content">
+                <div class="container">
+                    <p class="site-badge">Philosophy Notes</p>
+                    <h1>철학자 명언 생성기</h1>
+                    <p class="subtitle">
+                        생각을 정리하고 삶을 단단하게 만드는 명언을 엄선해 제공합니다.
+                        오늘의 문장을 읽고, 짧은 해설과 실천 아이디어를 확인하세요.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn primary" href="#quote-section">오늘의 명언 보기</a>
+                        <a class="btn ghost" href="#submit-section">명언 등록</a>
+                    </div>
+                    <div class="hero-meta">
+                        <div>
+                            <p class="meta-label">큐레이션 기준</p>
+                            <p class="meta-value">중복 없는 명언과 맥락 중심 해설</p>
+                        </div>
+                        <div>
+                            <p class="meta-label">업데이트 주기</p>
+                            <p class="meta-value">매주 신규 문장 추가</p>
+                        </div>
+                        <div>
+                            <p class="meta-label">사용자 경험</p>
+                            <p class="meta-value">광고는 콘텐츠보다 뒤에 배치</p>
+                        </div>
+                    </div>
+                    <nav class="site-nav" aria-label="페이지 안내">
+                        <a href="#quote-section">오늘의 명언</a>
+                        <a href="#about-section">사이트 소개</a>
+                        <a href="#insight-section">해설</a>
+                        <a href="#submit-section">명언 등록</a>
+                        <a href="#disqus_thread">댓글</a>
+                    </nav>
+                </div>
+            </div>
         </div>
     </header>
-    <main class="container">
-        <section id="quote-section" class="panel">
+    <main class="page">
+        <div class="container">
+        <section id="quote-section" class="panel delay-1">
             <h2>오늘의 명언</h2>
             <div id="quote-display" aria-live="polite"></div>
             <div class="quote-meta" aria-live="polite">
@@ -40,7 +64,7 @@
             </div>
             <div class="topic-tags" id="topic-tags" aria-label="추천 주제"></div>
         </section>
-        <section id="about-section" class="panel">
+        <section id="about-section" class="panel delay-2">
             <h2>사이트 소개</h2>
             <p>
                 이 사이트는 고전과 현대 철학자의 명언을 수집하고, 맥락을 정리해
@@ -52,7 +76,7 @@
                 <li>탐색 중심 구성: 핵심 문장과 해설을 한 화면에 제공합니다.</li>
             </ul>
         </section>
-        <section id="insight-section" class="panel">
+        <section id="insight-section" class="panel delay-3">
             <h2>짧은 해설</h2>
             <p class="helper-text">
                 명언을 읽고 끝내지 않도록, 사유를 확장하는 질문과 행동 제안을 함께 제공합니다.
@@ -72,14 +96,14 @@
                 </article>
             </div>
         </section>
-        <section class="panel">
+        <section class="panel delay-4">
             <h2>큐레이션 기준</h2>
             <p>
                 문장의 출처와 맥락을 확인하고, 의미가 분명한 문장을 우선 수록합니다.
                 중복된 문장이나 과장된 표현은 제외하며, 사용자의 이해를 돕는 해설을 제공합니다.
             </p>
         </section>
-        <section class="panel">
+        <section class="panel delay-5">
             <h2>주제별 아카이브</h2>
             <p class="helper-text">명언을 주제별로 정리해 두었습니다. 관심 주제를 골라 읽어보세요.</p>
             <div class="archive-grid">
@@ -97,7 +121,7 @@
                 </div>
             </div>
         </section>
-        <section id="submit-section" class="panel">
+        <section id="submit-section" class="panel delay-6">
             <form class="quote-form" action="https://formspree.io/f/xqepzpln" method="POST" id="quote-form">
                 <h2>내 명언 등록</h2>
                 <p class="helper-text">
@@ -112,14 +136,14 @@
                 <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
             </form>
         </section>
-        <section class="panel">
+        <section class="panel delay-7">
             <h2>이용 약속</h2>
             <p>
                 광고는 콘텐츠를 방해하지 않는 선에서만 표시되며, 정보 탐색이
                 우선입니다. 콘텐츠와 무관한 키워드나 과장된 표현을 사용하지 않습니다.
             </p>
         </section>
-        <section class="panel">
+        <section class="panel delay-8">
             <h2>자주 묻는 질문</h2>
             <dl class="faq">
                 <dt>명언의 출처는 어디인가요?</dt>
@@ -128,9 +152,10 @@
                 <dd>콘텐츠가 중심이 되도록 배치하며, 사용 경험을 해치지 않습니다.</dd>
             </dl>
         </section>
-        <section class="panel">
+        <section class="panel delay-9">
             <div id="disqus_thread"></div>
         </section>
+        </div>
     </main>
     <script>
         var disqus_config = function () {
