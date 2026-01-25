@@ -203,6 +203,31 @@ button:hover,
     backdrop-filter: blur(8px);
 }
 
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.lang-select {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: #2d3f36;
+    font-weight: 600;
+}
+
+.lang-select select {
+    border-radius: 999px;
+    border: 1px solid rgba(45, 74, 58, 0.35);
+    padding: 0.35rem 0.85rem;
+    background: #fff;
+    font-size: 0.85rem;
+}
+
 .site-badge {
     text-transform: uppercase;
     letter-spacing: 0.25rem;
